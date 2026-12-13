@@ -348,10 +348,10 @@ Your support is appreciated!
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with ❤️ by Harshal Lathiya\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>Built with ❤️ by Harshal Lathiya</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>Track smarter. Spend wiser. Save better.\</em>
-\</p>
+<p align="center">
+&#x20; <em>Track smarter. Spend wiser. Save better.</em>
+</p>
