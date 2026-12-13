@@ -1,11 +1,14 @@
 # 💰 Expense Tracker – Personal Finance Management System
 
-\<p align="center">   \<strong>Track your money. Manage your expenses. Take control of your finances.\</strong> \</p>
+<p align="center">  <strong>Track your money. Manage your expenses. Take control of your finances.</strong> </p>
 
-\<p align="center">   A responsive personal finance management web application built with PHP, MySQL, HTML, CSS, and JavaScript. \</p>
+<p align="center">   A responsive personal finance management web application built with PHP, MySQL, HTML, CSS, and JavaScript. </p>
 
 ---
+## 📸 Screenshots
 
+| ![Dashboard ](SS.png) |
+---
 ## 📌 About the Project
 
 **Expense Tracker** is a web-based personal finance management application designed to help users record, organize, and monitor their daily financial activities.
