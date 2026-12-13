@@ -1,4 +1,4 @@
-# 💰 Expense Tracker – Personal Finance Management System
+# Expense Tracker – Personal Finance Management System 💰 
 
 <p align="center">  <strong>Track your money. Manage your expenses. Take control of your finances.</strong> </p>
 
